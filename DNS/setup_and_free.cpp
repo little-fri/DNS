@@ -54,9 +54,9 @@ void server_start(struct DNS& dns) {
     }
     printf("Socket创建并绑定成功\n");
 }
-void free_resource(struct DNS& dns) {
+void free_resource(struct DNS*dns) {
     // 关闭socket
-    closesocket(dns.sock);
+    closesocket(dns->sock);
     // 清理Winsock
     WSACleanup();
     printf("资源已释放，程序退出\n");

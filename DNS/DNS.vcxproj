@@ -127,11 +127,16 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="get_and_analysis_DNS.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="server.cpp" />
     <ClCompile Include="setup_and_free.cpp" />
+    <ClCompile Include="table.cpp" />
+    <ClCompile Include="uthash.h" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="bug_print.h" />
+    <ClInclude Include="get_and_analysis_DNS.h" />
     <ClInclude Include="server.h" />
     <ClInclude Include="setup_and_free.h" />
     <ClInclude Include="table.h" />

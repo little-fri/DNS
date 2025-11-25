@@ -21,6 +21,18 @@
     <ClCompile Include="setup_and_free.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="table.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="uthash.h">
+      <Filter>头文件</Filter>
+    </ClCompile>
+    <ClCompile Include="server.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="get_and_analysis_DNS.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="setup_and_free.h">
@@ -33,6 +45,9 @@
       <Filter>头文件</Filter>
     </ClInclude>
     <ClInclude Include="bug_print.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="get_and_analysis_DNS.h">
       <Filter>头文件</Filter>
     </ClInclude>
   </ItemGroup>

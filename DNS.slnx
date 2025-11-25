@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="DNS/DNS.vcxproj" />
+  <Project Path="DNS/DNS.vcxproj" Id="7d8695f3-e963-4239-a227-a5209294edec" />
 </Solution>
